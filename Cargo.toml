@@ -1,0 +1,11 @@
+[package]
+name = "password-generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+blake3 = "1"
+rand = "0.8"
+clap = { version = "4.3", features = ["derive"] }
+sha3 = "0.10"                                     # For SHA3 hashing
+hex = "0.4"
